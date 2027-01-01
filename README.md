@@ -17,17 +17,15 @@ Specialization in **Database Engineering & Administration — UNICAMP** (Complet
 | **[AgroHarvest BR v2 — DuckDB Lakehouse](https://github.com/cirovisk/Agroharvest-BRv2)** | Data Engineering & API | Modular ETL/ELT integrating **9 public & climate sources**, columnar storage (**DuckDB + Apache Parquet**), `make validate-lakehouse` manifest checks, JSON logs (`run_id`), **12+ Pytest CI suites**, FastAPI + SlowAPI, Metabase & Docker/OCI. |
 | **[AgroHarvest BR v1 — PostgreSQL DW](https://github.com/cirovisk/AgroHarvest-BR)** | Data Warehouse & DBA | Relational **Star Schema** in **PostgreSQL / SQLAlchemy**, resilient HTTP client (throttling, retries, backoff), deterministic snapshots, `make validate-db` audits, **14 Pytest suites** in GitHub Actions & FastAPI. |
 | **[AgroHarvest ML (UNICAMP)](https://github.com/cirovisk/agroharvest-ml)** | Machine Learning & Analytics | Reproducible DuckDB/Parquet/Docker KDD pipeline with **Haversine geospatial matching**, 5-fold CV & GridSearchCV: **Random Forest R² = 0.805 (MAE = 610 kg/ha)**, **XGBoost R² = 0.794**, **MLP Classifier 69.2% accuracy** + scientific paper. |
-| **[Docker Monitor](https://github.com/cirovisk/docker-monitor)** | Python & Linux Infra | Native Linux **Python + GTK4/Libadwaita** desktop app for live container CPU/RAM monitoring, `docker logs -f`, `docker exec`, masked env secrets, and `systemd` daemon control. |
-| **[Miyoo ROMScrapper](https://github.com/cirovisk/miyoo-romscrapper)** | Rust · Concurrency · CI/CD | Desktop app with **1–8 concurrent workers**, SteamGridDB API integration, exact **XML DAT checksum** verification, pre-write backups, and automated GitHub Releases. |
-| **[hardlink-cleaner](https://github.com/cirovisk/hardlink-cleaner)** | Go · Linux Systems · CI/CD | Linux TUI for `device+inode` hardlink discovery, `dry-run` mode, audit history with safe restore, and automated **AMD64/ARM64 SHA-256** releases. |
+| **Linux Homelab (Self-Hosted Infra)** | Docker · Linux · Networking | Self-hosted Linux server orchestrating **7+ containerized services** with Docker/Docker Compose, persistent volumes, port isolation, and a **custom Caddy + DuckDNS Docker image** for dynamic DNS and automated HTTPS/TLS certificates. |
 
 ---
 
 ## Core Technical Stack
 
-- **Languages & Data:** Python (`Pandas`, `NumPy`, `PyArrow`, `SQLAlchemy`, `Scikit-Learn`, `XGBoost`), SQL (`CTEs`, `Window Functions`, query tuning), PySpark, R, Go, Rust
+- **Languages & Data:** Python (`Pandas`, `NumPy`, `PyArrow`, `SQLAlchemy`, `Scikit-Learn`, `XGBoost`), SQL (`CTEs`, `Window Functions`, query tuning, `PL/pgSQL`), PySpark, R
 - **Databases & Storage:** PostgreSQL, MySQL, DuckDB, Apache Parquet, Databricks, MongoDB
-- **APIs, Testing & Infra:** FastAPI (OpenAPI/Swagger, SlowAPI), Pytest, Docker, Docker Compose, Linux, GitHub Actions (CI/CD), Oracle Cloud (OCI)
+- **APIs, Testing & Infra:** FastAPI (OpenAPI/Swagger, SlowAPI), Pytest, Docker, Docker Compose, Linux, Caddy (Reverse Proxy / TLS), GitHub Actions (CI/CD), Oracle Cloud (OCI)
 - **Analytics & BI:** Metabase, Power BI, Matplotlib, Seaborn, Excel
 
 ---
